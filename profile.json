@@ -1,0 +1,81 @@
+{
+  "username": "maheerashakeel",
+  "name": "Mahira Shakeel",
+  "photo": "assets/photo.jpg",
+  "roles": [
+    "Full-stack developer",
+    "Next.js",
+    "NestJS",
+    "React Native"
+  ],
+  "chips": [
+    "Karachi, Pakistan",
+    "open to remote roles"
+  ],
+  "headlines": [
+    "I build web and mobile apps, from database to deploy.",
+    "Associate Full-Stack Developer at Knowfinity.ai.",
+    "I deployed knowfinity.ai, Ilmify, iSIMS, Haven and Native Blooms."
+  ],
+  "about": "I'm a full-stack developer in Karachi with a BS in Computer Science from Bahria University (2026). At Knowfinity.ai I work across backend, web and mobile on products like Ilmify and iSIMS, keep a live .NET checkout healthy by fixing payment, promo code and gift card bugs, and deploy our apps on Ubuntu with nginx and systemd.",
+  "now": "learning German and building my own clinic platform.",
+  "links": [
+    {
+      "kind": "website",
+      "label": "Portfolio",
+      "handle": "mahira-shakeel-portfolio",
+      "url": "https://mahira-shakeel-portfolio.vercel.app"
+    },
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/maheerashakeel",
+      "url": "https://www.linkedin.com/in/maheerashakeel"
+    }
+  ],
+  "work_subtitle": "things I've built and worked on",
+  "projects": [
+    {
+      "repo": "Ilmify",
+      "description": "Knowfinity.ai learning platform that turns lectures into notes, slides and quizzes.",
+      "language": "TypeScript",
+      "language_color": "#3178c6",
+      "url": "https://ilmify.knowfinity.ai"
+    },
+    {
+      "repo": "maison-noir",
+      "description": "Restaurant site with table QR ordering, an AI menu assistant and staff panels.",
+      "language": "TypeScript",
+      "language_color": "#3178c6",
+      "url": "https://maison-noir-web-ten.vercel.app"
+    },
+    {
+      "repo": "kiln-coffee",
+      "description": "Concept landing page for a coffee roaster, made with three.js, GSAP and Lenis.",
+      "language": "HTML",
+      "language_color": "#e34c26",
+      "url": "https://kiln-coffee-blue.vercel.app"
+    },
+    {
+      "repo": "mahira-shakeel-portfolio",
+      "description": "My portfolio: projects, experience and how to reach me.",
+      "language": "TypeScript",
+      "language_color": "#3178c6"
+    }
+  ],
+  "tools": [
+    "TypeScript",
+    "Next.js",
+    "React",
+    "React Native",
+    "NestJS",
+    "Node.js",
+    "C#",
+    "ASP.NET Core",
+    "PostgreSQL",
+    "Prisma",
+    "Tailwind CSS",
+    "Linux + nginx"
+  ],
+  "accent": "#d7ff3c"
+}
